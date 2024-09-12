@@ -1,0 +1,23 @@
+{
+  "name": "a11y-webdriverio-sample",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node app.js",
+    "test:webdriverio": "mocha --timeout 20000 --loader=ts-node/esm --exit 'webdriverio/*.test.*'",
+    "co:login": "aws codeartifact login --profile userway-codeartifact-profile --tool npm --repository userway-npm --domain userway --domain-owner --region us-west-2 384064702811"
+  },
+  "devDependencies": {
+    "@types/expect": "^24.3.0",
+    "@types/mocha": "^10.0.7",
+    "@types/node": "^20.11.30",
+    "@userway/a11y-webdriverio": "^0.0.2-dev-20240912065551",
+    "@userway/cicd-cli": "^0.0.81",
+    "expect": "^29.7.0",
+    "express": "^4.19.2",
+    "mocha": "^10.7.3",
+    "ts-mocha": "^10.0.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.2",
+    "webdriverio": "^9.0.9"
+  }
+}
