@@ -16,6 +16,7 @@ jobs:
 
       - name: Install npm packages
         run: |
+          npm run co:login
           npm install
           nohup npm run dev > output.log 2>&1 &
           sleep 5
