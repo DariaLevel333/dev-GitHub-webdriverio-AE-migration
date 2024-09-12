@@ -1,0 +1,32 @@
+name: Node.js CI
+on:
+  pull_request:
+    branches: ['main']
+  push:
+    branches: ['main']
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [18.x]
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install npm packages
+        run: |
+          npm install
+          nohup npm run dev > output.log 2>&1 &
+          sleep 5
+          curl -I http://localhost:1342/
+
+      - name: Run WebdriverIO tests
+        run: |
+          npm run test:webdriverio
+
+      - name: UserWay Accessibility Analysis
+        uses: UserWayOrg/cicd-action@qa
+        with:
+          token: ${{ secrets.USERWAY_TOKEN }}
+          report_paths: './uw-a11y-reports'
