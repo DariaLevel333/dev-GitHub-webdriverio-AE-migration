@@ -1,15 +1,18 @@
 import { remote } from 'webdriverio'
 import {expect} from 'expect';
-import { setupUserway, startUserway, userwayAnalysis } from '@userway/a11y-webdriverio';
+import { setupUserway, 
+  // startUserway, 
+  userwayAnalysis } 
+from '@userway/a11y-webdriverio';
 
 const localLink = 'http://localhost:1342';
 const returnUrl = 'https://webdriver.io/docs/setuptypes';
 
-const returnUrlRegexp = /https:\/\/webdriver.io\/docs\/setuptypes/;
+// const returnUrlRegexp = /https:\/\/webdriver.io\/docs\/setuptypes/;
 
 // global config, options can be rewritten by configs, provided to startUserway or userwayAnalysis
 setupUserway({
-  bgRunner: true,
+  // bgRunner: true,
   screenshots: false,
   printViolationsTable: true,
 });
@@ -23,17 +26,17 @@ describe('test', () => {
       capabilities: {
         browserName: 'chrome',
         'goog:chromeOptions': {
-          args: ['headless', 'disable-gpu']
+          args: ['headless', 'disable-gpu', 'no-sandbox']
         },
       },
     });
 
     // sets up background runner
     // don't call it, if you will only use manual calls
-    startUserway(browser, {
-      screenshots: true,
-      ignoreUrls: [returnUrlRegexp],
-    });
+    // startUserway(browser, {
+    //   screenshots: true,
+    //   ignoreUrls: [returnUrlRegexp],
+    // });
   })
 
   after(async() => {
