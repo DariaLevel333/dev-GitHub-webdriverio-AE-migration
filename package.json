@@ -3,13 +3,16 @@
   "version": "1.0.0",
   "scripts": {
     "dev": "node app.js",
-    "test:webdriverio": "mocha --timeout 20000 --loader=ts-node/esm --exit 'webdriverio/*.test.*'"
+    "test:webdriverio": "mocha --timeout 20000 --loader=ts-node/esm --exit 'webdriverio/*.test.*'",
+    "test:wdio": "wdio run ./wdio.conf.ts"
   },
   "devDependencies": {
     "@types/expect": "^24.3.0",
     "@types/mocha": "^10.0.7",
     "@types/node": "^20.11.30",
     "@userway/cicd-cli": "^0.0.81",
+    "@wdio/mocha-framework": "^9.0.8",
+    "@wdio/spec-reporter": "^9.0.8",
     "expect": "^29.7.0",
     "express": "^4.19.2",
     "mocha": "^10.7.3",
@@ -19,7 +22,9 @@
     "webdriverio": "^9.0.9"
   },
   "dependencies": {
-    "@userway/a11y-webdriverio": "^0.0.2-dev-20240912065551"
+    "@userway/a11y-webdriverio": "^0.0.2-dev-20240912065551",
+    "@wdio/cli": "^9.0.9",
+    "@wdio/local-runner": "^9.0.9"
   },
   "overrides": {
     "glob": "11.0.0"
