@@ -19,7 +19,7 @@
     "webdriverio": "^9.0.9"
   },
   "dependencies": {
-    "@userway/a11y-webdriverio": "^0.0.2"
+    "@userway/a11y-webdriverio": "^0.0.2-dev-20240912065551"
   },
   "overrides": {
     "glob": "11.0.0"
