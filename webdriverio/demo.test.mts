@@ -9,7 +9,7 @@ const returnUrl = "https://webdriver.io/docs/setuptypes";
 
 describe("test webdriverio standalone", () => {
   after(async () => {
-    await browser.deleteSession();
+    await browser.closeWindow();
   });
 
   it("should return if url is in return urls", async () => {
