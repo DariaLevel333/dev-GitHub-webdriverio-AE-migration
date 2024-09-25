@@ -9,7 +9,7 @@ before(async () => {
   setupUserway({
     // bgRunner: true,
     printViolationsTable: true,
-    screenshots: true,
+    screenshots: false,
     ignoreUrls: [returnUrlRegexp],
   });
 
@@ -17,7 +17,7 @@ before(async () => {
     capabilities: {
       browserName: "chrome",
       "goog:chromeOptions": {
-        args: ["headless", "no-sandbox"],
+        args: ["headless", "disable-gpu", "no-sandbox"],
       },
     },
   });
