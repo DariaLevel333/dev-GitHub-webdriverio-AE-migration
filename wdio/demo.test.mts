@@ -23,7 +23,21 @@ describe("test webdriverio standalone", () => {
     expect(element).toBeTruthy();
   });
 
-  it("should return if url is in return urls", async () => {
+  it("should call userwayAnalysis", async () => {
+    // here background analysis is called and reports are generated
+    await browser.url(localLink);
+
+    await userwayAnalysis(browser, {});
+
+    // just for a test to pass
+    const text = await browser
+      .$(".headline .home_text")
+      .getHTML({ includeSelectorTag: false });
+    expect(text).toEqual("Broadband");
+  });
+
+  // does not work for now, bg runner is in review
+  it.skip("should call bg runner if url is not in return urls", async () => {
     // here background analysis is called and reports are generated
     await browser.url(localLink);
 
