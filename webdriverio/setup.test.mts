@@ -4,15 +4,15 @@ import { remote } from "webdriverio";
 const returnUrlRegexp = /https:\/\/webdriver.io\/docs\/setuptypes/;
 export let browser: WebdriverIO.Browser;
 
-// global config, options can be rewritten by configs, provided to startUserway or userwayAnalysis
-setupUserway({
-  // bgRunner: true,
-  printViolationsTable: true,
-  screenshots: true,
-  ignoreUrls: [returnUrlRegexp],
-});
-
 before(async () => {
+  // global config, options can be rewritten by configs, provided to startUserway or userwayAnalysis
+  setupUserway({
+    // bgRunner: true,
+    printViolationsTable: true,
+    screenshots: true,
+    ignoreUrls: [returnUrlRegexp],
+  });
+
   browser = await remote({
     capabilities: {
       browserName: "chrome",
