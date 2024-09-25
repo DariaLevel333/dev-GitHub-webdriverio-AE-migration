@@ -7,12 +7,6 @@ import { browser } from "./setup.test.mjs";
 const localLink = "http://localhost:1342";
 const returnUrl = "https://webdriver.io/docs/setuptypes";
 
-function sleep(ms: number) {
-  return new Promise((resolve) => {
-    setTimeout(resolve, ms);
-  });
-}
-
 describe("test webdriverio standalone", () => {
   after(async () => {
     await browser.closeWindow();
@@ -32,10 +26,6 @@ describe("test webdriverio standalone", () => {
   it("should call userwayAnalysis", async () => {
     // here background analysis is called and reports are generated
     await browser.url(localLink);
-    const elem = await browser.$('.footer');
-    await elem.scrollIntoView();
-    await elem.scrollIntoView({ block: 'center', inline: 'center' });
-    await sleep(1000);
 
     await userwayAnalysis(browser, {});
 

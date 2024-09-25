@@ -17,7 +17,7 @@ before(async () => {
     capabilities: {
       browserName: "chrome",
       "goog:chromeOptions": {
-        args: ["headless", "disable-gpu", "no-sandbox"],
+        args: ["headless", "no-sandbox"],
       },
     },
   });
