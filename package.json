@@ -10,7 +10,8 @@
     "@types/expect": "^24.3.0",
     "@types/mocha": "^10.0.7",
     "@types/node": "^20.11.30",
-    "@userway/cicd-cli": "^0.0.81",
+    "@userway/a11y-webdriverio": "^0.0.9",
+    "@userway/cicd-cli": "^0.1.6",
     "@wdio/mocha-framework": "^9.0.8",
     "@wdio/spec-reporter": "^9.0.8",
     "expect": "^29.7.0",
@@ -22,7 +23,6 @@
     "webdriverio": "^9.0.9"
   },
   "dependencies": {
-    "@userway/a11y-webdriverio": "^0.0.4",
     "@wdio/cli": "^9.0.9",
     "@wdio/local-runner": "^9.0.9"
   },

@@ -1,0 +1,8 @@
+import type { Config } from "@userway/cicd-cli";
+
+export default {
+  organization: "dmytro-fedkiv-10-levelaccess-com-ctwdj",
+  project: "a11y-webdriverio-sample",
+  token: process.env.LEVEL_CI_TOKEN,
+  reportPaths: ["./uw-a11y-reports"],
+} satisfies Config;

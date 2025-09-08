@@ -1,9 +1,9 @@
 name: Node.js CI
 on:
   pull_request:
-    branches: ['main']
+    branches: ["main"]
   push:
-    branches: ['main']
+    branches: ["main"]
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -30,8 +30,7 @@ jobs:
         run: |
           npm run test:webdriverio
 
-      - name: UserWay Accessibility Analysis
-        uses: UserWayOrg/cicd-action@qa
+      - name: Level CI Accessibility Analysis
+        uses: UserWayOrg/cicd-action@main
         with:
-          token: ${{ secrets.USERWAY_TOKEN }}
-          report_paths: './uw-a11y-reports'
+          token: ${{ secrets.LEVEL_CI_TOKEN }}
