@@ -32,5 +32,5 @@ jobs:
 
       - name: Level CI Accessibility Analysis
         uses: UserWayOrg/cicd-action@main
-        with:
-          token: ${{ secrets.LEVEL_CI_TOKEN }}
+        env:
+          LEVEL_CI_TOKEN: ${{ secrets.LEVEL_CI_TOKEN }}
