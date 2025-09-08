@@ -5,4 +5,5 @@ export default {
   project: "a11y-webdriverio-sample",
   token: process.env.LEVEL_CI_TOKEN,
   reportPaths: ["./uw-a11y-reports"],
+  server: "https://api.dev.userway.dev/",
 } satisfies Config;
