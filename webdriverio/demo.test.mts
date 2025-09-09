@@ -1,3 +1,4 @@
+import { levelAnalyze } from "@level-ci/a11y-webdriverio-dev";
 import { expect } from "expect";
 import { browser } from "./setup.test.mjs";
 
@@ -11,7 +12,7 @@ describe("test webdriverio standalone", () => {
   it("should call levelAnalyze", async () => {
     await browser.url(localLink);
 
-    // await levelAnalyze(browser);
+    await levelAnalyze(browser);
 
     const text = await browser.$(".headline .home_text").getHTML(false);
 
