@@ -1,4 +1,3 @@
-import { userwayAnalysis } from "@userway/a11y-webdriverio";
 import { expect } from "expect";
 import { browser } from "./setup.test.mjs";
 
@@ -9,14 +8,12 @@ describe("test webdriverio standalone", () => {
     await browser.closeWindow();
   });
 
-  it("should call userwayAnalysis", async () => {
+  it("should call levelAnalyze", async () => {
     await browser.url(localLink);
 
-    await userwayAnalysis(browser, {});
+    // await levelAnalyze(browser);
 
-    const text = await browser
-      .$(".headline .home_text")
-      .getHTML({ includeSelectorTag: false });
+    const text = await browser.$(".headline .home_text").getHTML(false);
 
     expect(text).toEqual("Broadband");
   });

@@ -1,20 +1,17 @@
 {
   "compilerOptions": {
-    "target": "ES2020",
+    "target": "es2022",
     "useDefineForClassFields": true,
-    "lib": ["ES2020", "DOM", "DOM.Iterable"],
-    "module": "ESNext",
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "module": "nodenext",
     "skipLibCheck": true,
     /* Bundler mode */
-    "moduleResolution": "bundler",
+    "moduleResolution": "NodeNext",
     "allowImportingTsExtensions": true,
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,
-    "types": [
-      "mocha",
-      "@userway/a11y-webdriverio",
-    ],
+    "types": ["mocha", "@level-ci/a11y-webdriverio-dev"],
     /* Linting */
     "strict": true,
     "noUnusedLocals": true,
@@ -22,6 +19,5 @@
     "noFallthroughCasesInSwitch": true,
     "esModuleInterop": true
   },
-  "include": ["src", "webdriverio"],
-  "references": [{ "path": "./tsconfig.node.json" }]
+  "include": ["src", "webdriverio"]
 }

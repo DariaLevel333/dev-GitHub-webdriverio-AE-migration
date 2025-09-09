@@ -1,7 +1,7 @@
 .idea
 /node_modules
 /test-results/
-/uw-a11y-reports
+/level-ci-reports
 /playwright-report/
 /blob-report/
 /playwright/.cache/
