@@ -4,6 +4,6 @@ export default {
   organization: "dmytro-fedkiv-10-levelaccess-com-ctwdj",
   project: "a11y-webdriverio-sample",
   token: process.env.LEVEL_CI_TOKEN,
-  reportPaths: ["./uw-a11y-reports"],
+  reportPaths: ["./level-ci-reports"],
   server: "https://api.dev.userway.dev/",
 } satisfies Config;
