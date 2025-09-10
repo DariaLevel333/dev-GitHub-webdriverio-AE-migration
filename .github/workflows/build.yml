@@ -25,6 +25,8 @@ jobs:
           nohup npm run dev > output.log 2>&1 &
           sleep 5
           curl -I http://localhost:1342/
+        env:
+          CLOUDSMITH_TOKEN: ${{ secrets.CLOUDSMITH_TOKEN }}
 
       - name: Run WebdriverIO tests
         run: |

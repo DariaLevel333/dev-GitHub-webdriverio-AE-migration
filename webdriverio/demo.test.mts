@@ -18,4 +18,22 @@ describe("test webdriverio standalone", () => {
 
     expect(text).toEqual("Broadband");
   });
+
+  it("should login to Level CI", async () => {
+    await browser.url("https://dev.uw.ci.levelaccess.io/login");
+
+    await browser
+      .$('form input[type="email"]')
+      .setValue("dmytro.fedkiv@userway.org");
+    await browser
+      .$('form input[type="password"]')
+      .setValue("NBH5tqx_mtc8xef2xfr");
+    await browser.$('form button[type="submit"]').click();
+
+    await browser.pause(5_000);
+
+    await levelAnalyze(browser);
+
+    expect(await browser.getUrl()).toContain("dmytro-fedkiv");
+  });
 });

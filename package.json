@@ -3,8 +3,7 @@
   "version": "1.0.0",
   "scripts": {
     "dev": "node app.js",
-    "test:webdriverio": "mocha --timeout 20000 --loader=ts-node/esm --exit 'webdriverio/*.test.*'",
-    "test:wdio": "wdio run ./wdio.conf.ts"
+    "test:webdriverio": "mocha --timeout 20000 --loader=ts-node/esm --exit 'webdriverio/*.test.*'"
   },
   "devDependencies": {
     "@level-ci/a11y-webdriverio-dev": "^0.1.0-dev.53",
