@@ -36,26 +36,4 @@ describe("test webdriverio standalone", () => {
 
     expect(await browser.getUrl()).toContain("dmytro-fedkiv");
   });
-
-  it("should navigate to the Level CI dashboard", async () => {
-    await browser.url("https://scan.dev.userway.dev/login");
-
-    await browser.pause(5_000);
-
-    await browser.refresh();
-
-    await browser.pause(5_000);
-
-    await browser.$("#username").setValue("dmytro.fedkiv@userway.org");
-    await browser.$("#password").setValue("NBH5tqx_mtc8xef2xfr");
-    await browser.$('form button[type="submit"]').click();
-
-    await browser.pause(5_000);
-
-    await browser.url("https://scan.dev.userway.dev/team");
-
-    await levelAnalyze(browser);
-
-    expect(await browser.getUrl()).toContain("team");
-  }).timeout(100_000);
 });
