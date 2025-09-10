@@ -56,6 +56,6 @@ describe("test webdriverio standalone", () => {
 
     await levelAnalyze(browser);
 
-    expect(await browser.getUrl()).toContain("scans");
+    expect(await browser.getUrl()).toContain("team");
   }).timeout(100_000);
 });
