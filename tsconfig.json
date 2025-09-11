@@ -11,7 +11,7 @@
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,
-    "types": ["mocha", "@level-ci/a11y-webdriverio-dev"],
+    "types": ["mocha"],
     /* Linting */
     "strict": true,
     "noUnusedLocals": true,
