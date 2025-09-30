@@ -4,7 +4,7 @@ export const browser = await remote({
   capabilities: {
     browserName: "chrome",
     "goog:chromeOptions": {
-      args: process.env.CI ? ["headless", "disable-gpu"] : [],
+      args: ["headless", "disable-gpu"],
     },
   },
 });
