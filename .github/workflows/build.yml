@@ -37,6 +37,6 @@ jobs:
           npm run test:webdriverio
 
       - name: Level CI Accessibility Analysis
-        uses: UserWayOrg/cicd-action@main
+        uses: levelaccess/level-ci@dev
         env:
           LEVEL_CI_TOKEN: ${{ secrets.LEVEL_CI_TOKEN }}
