@@ -19,5 +19,5 @@
     "noFallthroughCasesInSwitch": true,
     "esModuleInterop": true
   },
-  "include": ["src", "webdriverio"]
+  "include": ["src", "test/specs"]
 }
